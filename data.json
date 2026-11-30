@@ -1,7 +1,7 @@
 {
  "titel": "De verzamelingen van Tom en Gerie",
  "ondertitel": "Platen, Stephen King en vondsten",
- "bijgewerkt": "2026-11-29T04:30:09+00:00",
+ "bijgewerkt": "2026-11-30T04:30:09+00:00",
  "collecties": [
   {
    "id": "01a18bce-3b9e-744d-bebf-d0201d07006b",
@@ -18075,6 +18075,175 @@
       ]
      ],
      "discogs": "https://www.discogs.com/release/12581475-Suzanne-Vega-Suzanne-Vega"
+    },
+    {
+     "id": "01a22a3d-eeb1-7e88-b425-ada44b63acf4",
+     "naam": "Rammstein live in Mexico",
+     "sub": "Rammstein",
+     "groep": "",
+     "cover": "covers/01a22a3d-eeb1-7e88-b425-ada44b63acf4-50db580c.jpg",
+     "toegevoegd": "2026-11-30T03:17:11+01:00",
+     "velden": [
+      [
+       "Inventarisnummer",
+       "PL-0160"
+      ],
+      [
+       "Artiest",
+       "Rammstein"
+      ],
+      [
+       "Jaar",
+       "2026"
+      ],
+      [
+       "Label / Nr.",
+       "Universal Music Group – 0199957829625"
+      ],
+      [
+       "Formaat",
+       "Box Set"
+      ],
+      [
+       "Genre",
+       "Industrial Metal"
+      ],
+      [
+       "Land",
+       "Mexico"
+      ],
+      [
+       "Staat Vinyl",
+       "Very Good Plus (VG+)"
+      ],
+      [
+       "Staat Hoes",
+       "Very Good Plus (VG+)"
+      ]
+     ],
+     "tracks": [
+      [
+       "A1",
+       "Intro",
+       ""
+      ],
+      [
+       "A2",
+       "Armee Der Tristen",
+       ""
+      ],
+      [
+       "A3",
+       "Zick Zack",
+       ""
+      ],
+      [
+       "A4",
+       "Links 2 3 4",
+       ""
+      ],
+      [
+       "B1",
+       "Sehnsucht",
+       ""
+      ],
+      [
+       "B2",
+       "Zeig Dich",
+       ""
+      ],
+      [
+       "B3",
+       "Mein Herz Brennt",
+       ""
+      ],
+      [
+       "C1",
+       "Puppe",
+       ""
+      ],
+      [
+       "C2",
+       "Heirate Mich",
+       ""
+      ],
+      [
+       "D1",
+       "Zeit",
+       ""
+      ],
+      [
+       "D2",
+       "DJ Set Deutschland",
+       ""
+      ],
+      [
+       "D3",
+       "Deutschland",
+       ""
+      ],
+      [
+       "E1",
+       "Radio",
+       ""
+      ],
+      [
+       "E2",
+       "Mein Teil",
+       ""
+      ],
+      [
+       "E3",
+       "Du Hast",
+       ""
+      ],
+      [
+       "F1",
+       "Sonne",
+       ""
+      ],
+      [
+       "F2",
+       "Engel",
+       ""
+      ],
+      [
+       "F3",
+       "Auslander",
+       ""
+      ],
+      [
+       "G1",
+       "Du Riechst So Gut",
+       ""
+      ],
+      [
+       "G2",
+       "Pussy",
+       ""
+      ],
+      [
+       "G3",
+       "Rammstein",
+       ""
+      ],
+      [
+       "H1",
+       "Ich Will",
+       ""
+      ],
+      [
+       "H2",
+       "Adieu",
+       ""
+      ],
+      [
+       "H3",
+       "Te Quiero Puta!",
+       ""
+      ]
+     ],
+     "discogs": "https://www.discogs.com/release/39097311-Rammstein-Live-In-Mexico-City"
     }
    ]
   },
