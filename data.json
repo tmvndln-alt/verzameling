@@ -1,7 +1,7 @@
 {
  "titel": "De verzamelingen van Tom en Gerie",
  "ondertitel": "Platen, Stephen King en vondsten",
- "bijgewerkt": "2026-12-06T04:30:12+00:00",
+ "bijgewerkt": "2026-12-07T04:30:09+00:00",
  "collecties": [
   {
    "id": "01a18bce-3b9e-744d-bebf-d0201d07006b",
@@ -23339,6 +23339,254 @@
       [
        "Conditie",
        "zeer goed"
+      ]
+     ]
+    },
+    {
+     "id": "01a24e5c-f356-761f-9a57-e3b1acc5cf6c",
+     "naam": "Doos met vintage glazen kerstballen",
+     "sub": "ca. 1950 - 1970",
+     "groep": "",
+     "cover": "covers/01a24e5c-f356-761f-9a57-e3b1acc5cf6c-6956d365.jpg",
+     "toegevoegd": "2026-12-06",
+     "velden": [
+      [
+       "Inventarisnummer",
+       "VB-0156"
+      ],
+      [
+       "Categorie",
+       "vintage kerstdecoratie"
+      ],
+      [
+       "Periode",
+       "ca. 1950 - 1970"
+      ],
+      [
+       "Materiaal",
+       "mondgeblazen glas, metaal"
+      ],
+      [
+       "Conditie",
+       "goed met lichte ouderdomssporen"
+      ]
+     ]
+    },
+    {
+     "id": "01a24e5c-f499-73cc-a403-8271b6dcb1c8",
+     "naam": "Vintage Tomado wandrek",
+     "sub": "jaren 50 / 60",
+     "groep": "",
+     "cover": "covers/01a24e5c-f499-73cc-a403-8271b6dcb1c8-78a37fac.jpg",
+     "toegevoegd": "2026-12-06",
+     "velden": [
+      [
+       "Inventarisnummer",
+       "VB-0157"
+      ],
+      [
+       "Categorie",
+       "meubels"
+      ],
+      [
+       "Merk / maker",
+       "Tomado (ontwerp Adriaan Dekker)"
+      ],
+      [
+       "Periode",
+       "jaren 50 / 60"
+      ],
+      [
+       "Materiaal",
+       "gelakt plaatstaal en draadstaal"
+      ],
+      [
+       "Conditie",
+       "goede vintage staat met lichte gebruikssporen"
+      ]
+     ]
+    },
+    {
+     "id": "01a24e5c-f517-789d-a8c4-80f8a347ea48",
+     "naam": "Vintage kersttafereel op berkenhouten schijf",
+     "sub": "jaren 60 / 70",
+     "groep": "",
+     "cover": "covers/01a24e5c-f517-789d-a8c4-80f8a347ea48-b8101a99.jpg",
+     "toegevoegd": "2026-12-06",
+     "velden": [
+      [
+       "Inventarisnummer",
+       "VB-0158"
+      ],
+      [
+       "Categorie",
+       "kerstdecoratie / vintage verzamelobject"
+      ],
+      [
+       "Periode",
+       "jaren 60 / 70"
+      ],
+      [
+       "Materiaal",
+       "hout, textiel, kunststof"
+      ],
+      [
+       "Conditie",
+       "goede vintage staat"
+      ]
+     ]
+    },
+    {
+     "id": "01a24e5c-f5af-7a73-8baa-2cfada887391",
+     "naam": "Vintage kerstmannetje van dennenappel met kaarsenhouder",
+     "sub": "jaren 60 / 70",
+     "groep": "",
+     "cover": "covers/01a24e5c-f5af-7a73-8baa-2cfada887391-6484cc15.jpg",
+     "toegevoegd": "2026-12-06",
+     "velden": [
+      [
+       "Inventarisnummer",
+       "VB-0159"
+      ],
+      [
+       "Categorie",
+       "kerstdecoratie"
+      ],
+      [
+       "Periode",
+       "jaren 60 / 70"
+      ],
+      [
+       "Materiaal",
+       "dennenappel, kunststof, chenilledraad, hout"
+      ],
+      [
+       "Conditie",
+       "goede vintage staat"
+      ]
+     ]
+    },
+    {
+     "id": "01a24e5c-f643-7293-8393-9da9f1713203",
+     "naam": "Collectie vintage glazen kerstboompieken",
+     "sub": "ca. 1950 - 1970",
+     "groep": "",
+     "cover": "covers/01a24e5c-f643-7293-8393-9da9f1713203-e9244be4.jpg",
+     "toegevoegd": "2026-12-06",
+     "velden": [
+      [
+       "Inventarisnummer",
+       "VB-0160"
+      ],
+      [
+       "Categorie",
+       "kerstdecoratie / glaswerk"
+      ],
+      [
+       "Merk / maker",
+       "Mogelijk Lauscha (Duitsland) of Tsjechoslowakije"
+      ],
+      [
+       "Periode",
+       "ca. 1950 - 1970"
+      ],
+      [
+       "Materiaal",
+       "mondgeblazen glas, kwikzilver, glitter en metaaldraad"
+      ],
+      [
+       "Conditie",
+       "goede vintage staat met lichte ouderdomssporen"
+      ]
+     ]
+    },
+    {
+     "id": "01a24e5c-f6e2-7b87-95b0-312260bb5c5e",
+     "naam": "Vintage plastic kersthanger met lantaarn en hulst",
+     "sub": "ca. 1960 - 1970",
+     "groep": "",
+     "cover": "covers/01a24e5c-f6e2-7b87-95b0-312260bb5c5e-779c9f60.jpg",
+     "toegevoegd": "2026-12-06",
+     "velden": [
+      [
+       "Inventarisnummer",
+       "VB-0161"
+      ],
+      [
+       "Categorie",
+       "kerstdecoratie"
+      ],
+      [
+       "Periode",
+       "ca. 1960 - 1970"
+      ],
+      [
+       "Materiaal",
+       "kunststof / plastic"
+      ],
+      [
+       "Conditie",
+       "goede vintage staat"
+      ]
+     ]
+    },
+    {
+     "id": "01a24e5c-f775-73f5-9b06-3167e5f36078",
+     "naam": "Vintage kerstkabouter met dennenappels",
+     "sub": "ca. 1960-1975",
+     "groep": "",
+     "cover": "covers/01a24e5c-f775-73f5-9b06-3167e5f36078-f8b97a6b.jpg",
+     "toegevoegd": "2026-12-06",
+     "velden": [
+      [
+       "Inventarisnummer",
+       "VB-0162"
+      ],
+      [
+       "Categorie",
+       "vintage kerstdecoratie"
+      ],
+      [
+       "Periode",
+       "ca. 1960-1975"
+      ],
+      [
+       "Materiaal",
+       "dennenappels, kunststof, vilt, borsteldraad"
+      ],
+      [
+       "Conditie",
+       "goede vintage staat"
+      ]
+     ]
+    },
+    {
+     "id": "01a24e5c-f809-7a1b-8125-6aef5de5be98",
+     "naam": "Vintage kersttafereel met kabouter en boompje",
+     "sub": "jaren 60 / 70",
+     "groep": "",
+     "cover": "covers/01a24e5c-f809-7a1b-8125-6aef5de5be98-ef04219d.jpg",
+     "toegevoegd": "2026-12-06",
+     "velden": [
+      [
+       "Inventarisnummer",
+       "VB-0163"
+      ],
+      [
+       "Categorie",
+       "kerstdecoratie, vintage verzamelobject"
+      ],
+      [
+       "Periode",
+       "jaren 60 / 70"
+      ],
+      [
+       "Materiaal",
+       "kunststof, textiel, hout, gips/composiet"
+      ],
+      [
+       "Conditie",
+       "gebruikte vintage staat met lichte veroudering"
       ]
      ]
     }
