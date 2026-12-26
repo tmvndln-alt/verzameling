@@ -1,7 +1,7 @@
 {
  "titel": "De verzamelingen van Tom en Gerie",
  "ondertitel": "Platen, Stephen King en vondsten",
- "bijgewerkt": "2026-12-26T04:30:04+00:00",
+ "bijgewerkt": "2026-12-26T13:09:00+00:00",
  "collecties": [
   {
    "id": "01a18bce-3b9e-744d-bebf-d0201d07006b",
@@ -18244,6 +18244,99 @@
       ]
      ],
      "discogs": "https://www.discogs.com/release/39097311-Rammstein-Live-In-Mexico-City"
+    },
+    {
+     "id": "01a2b276-69fa-779e-bb00-40b3acb54001",
+     "naam": "Powerslave",
+     "sub": "Iron Maiden",
+     "groep": "",
+     "cover": "covers/01a2b276-69fa-779e-bb00-40b3acb54001-05da16c8.webp",
+     "toegevoegd": "2026-12-26T14:07:14+01:00",
+     "velden": [
+      [
+       "Inventarisnummer",
+       "PL-0161"
+      ],
+      [
+       "Artiest",
+       "Iron Maiden"
+      ],
+      [
+       "Jaar",
+       "2024"
+      ],
+      [
+       "Label / Nr.",
+       "Parlophone 5054197784330"
+      ],
+      [
+       "Barcode",
+       "5054197784330"
+      ],
+      [
+       "Formaat",
+       "LP"
+      ],
+      [
+       "Genre",
+       "Heavy Metal"
+      ],
+      [
+       "Land",
+       "Duitsland"
+      ],
+      [
+       "Staat Vinyl",
+       "Very Good Plus (VG+)"
+      ],
+      [
+       "Staat Hoes",
+       "Very Good Plus (VG+)"
+      ]
+     ],
+     "tracks": [
+      [
+       "A1",
+       "Aces High",
+       "4:31"
+      ],
+      [
+       "A2",
+       "2 Minutes To Midnight",
+       "6:04"
+      ],
+      [
+       "A3",
+       "Losfer Words (Big 'Orra)",
+       "4:15"
+      ],
+      [
+       "A4",
+       "Flash Of The Blade",
+       "4:05"
+      ],
+      [
+       "A5",
+       "The Duellists",
+       "6:18"
+      ],
+      [
+       "B1",
+       "Back In The Village",
+       "5:02"
+      ],
+      [
+       "B2",
+       "Powerslave",
+       "7:12"
+      ],
+      [
+       "B3",
+       "Rime Of The Ancient Mariner",
+       "13:45"
+      ]
+     ],
+     "discogs": "https://www.discogs.com/release/28454590-Iron-Maiden-Powerslave"
     }
    ]
   },
