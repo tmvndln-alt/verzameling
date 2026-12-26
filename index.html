@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>De verzamelingen van Tom en Gerie</title>
 <meta name="description" content="Platen, Stephen King-boeken en vondsten">
-<meta name="theme-color" content="#f3eee4">
+<meta name="theme-color" content="#1B2A1E">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -13,19 +13,15 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="manifest" href="manifest.webmanifest">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Work+Sans:wght@400;500;600&display=swap">
 <style>
   :root {
-    --papier: #f3eee4;
-    --papier-2: #e9e2d4;
-    --inkt: #1f1b16;
-    --inkt-zacht: #6b6257;
-    --accent: #b8471b;
-    --lijn: #d8cfbf;
-    --kaart: #fffdf8;
-    --schaduw: 0 1px 2px rgba(40,30,20,.12), 0 6px 16px rgba(40,30,20,.10);
-    --schaduw-hoog: 0 2px 4px rgba(40,30,20,.14), 0 14px 30px rgba(40,30,20,.18);
-    --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color-scheme: light dark;
+    --papier: light-dark(#EFE7D2,#141d16); --papier-2: light-dark(#ddd1b3,#28362c); --inkt: light-dark(#1B2A1E,#f0e8d4); --inkt-zacht: light-dark(#5b5a45,#b9b49c);
+    --accent: light-dark(#8f3325,#eb9a86); --lijn: light-dark(#D3C6A4,#36463a); --kaart: light-dark(#FBF7EC,#1f2b22); --bos: #1B2A1E; --messing: #C6954A;
+    --schaduw: 0 1px 2px rgba(20,30,20,.14), 0 6px 14px rgba(20,30,20,.12); --schaduw-hoog: 0 2px 4px rgba(20,30,20,.16), 0 14px 28px rgba(20,30,20,.22);
+    --serif: Fraunces, "Iowan Old Style", Palatino, Georgia, serif; --sans: "Work Sans", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   }
   * { box-sizing: border-box; }
   html, body { margin: 0; }
@@ -220,6 +216,47 @@
 
   footer { max-width: 1280px; margin: 0 auto; padding: 0 24px 40px; color: var(--inkt-zacht); font-size: 13px; }
 
+  /* ---------- Nieuwe vormgeving ---------- */
+  .kopband { background: var(--bos); color: #F5EEDC; }
+  header.kop { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(16px,4vw,48px); align-items: center; padding: calc(clamp(18px,3vw,36px) + env(safe-area-inset-top)) 24px clamp(18px,3vw,36px); }
+  .kop h1 { font-size: clamp(32px,5vw,52px); line-height: 1.05; } .kop p { color: #d6cdb2; }
+  #dag { appearance: none; border: 0; padding: 0; font: inherit; color: #fff; text-align: left; cursor: pointer; position: relative; display: block; width: 100%; aspect-ratio: 4/3; border-radius: 10px; overflow: hidden; background: #33463a; }
+  #dag img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  #dag span { position: absolute; inset: auto 0 0; padding: 48px 16px 14px; background: linear-gradient(transparent,#101a12ee); font-size: 14px; }
+  #dag b { display: block; font: 600 20px/1.2 var(--serif); }
+  nav.tabs { background: var(--bos); border-bottom: 0; border-top: 1px solid #35483a; backdrop-filter: none; -webkit-backdrop-filter: none; }
+  .tab { min-height: 44px; align-items: center; background: transparent; color: #F5EEDC; border-color: #4a6150; font-size: 16px; } .tab .aantal { color: #d6cdb2; }
+  .tab[aria-selected="true"] { background: var(--messing); color: #1B2A1E; border-color: var(--messing); font-weight: 600; } .tab[aria-selected="true"] .aantal { color: #1B2A1E; }
+  .zoek, .sorteer { min-height: 44px; font-size: 16px; }
+  .onderschrift { margin-top: 12px; } .titel { font: 600 16px/1.25 var(--serif); } .sub { font-size: 14px; }
+  .raster { align-items: start; } .item { min-width: 0; display: flex; flex-direction: column; align-items: stretch; justify-content: flex-start; } .hoes { width: 100%; } .item .onderschrift { min-width: 0; }
+  @media (max-width: 520px) { .raster { grid-template-columns: repeat(2, minmax(0, 1fr)); } .sorteer { max-width: 42%; } }
+  .status { font-size: 15px; } .item:focus-visible, #dag:focus-visible, .blader:focus-visible { outline: 3px solid var(--messing); outline-offset: 2px; }
+  .blader { position: absolute; bottom: 14px; z-index: 4; width: 48px; height: 48px; border: 0; border-radius: 50%; background: #F5EEDCe6; color: #1B2A1E; font-size: 22px; line-height: 1; cursor: pointer; box-shadow: var(--schaduw); }
+  #vorige { left: 14px; } #volgende { right: 14px; }
+  .sluit { width: 46px; height: 46px; background: #F5EEDCe6; color: #1B2A1E; }
+  .detail-beeld { background: #101a12; } .detail-links { position: relative; } .detail-links .detail-beeld { height: 100%; }
+  .detail-beeld .beeld { background: transparent; box-shadow: none; } .vorm-boek .detail-beeld .beeld::after { content: none; }
+  .detail-tekst h2 { font-size: clamp(25px,3vw,34px); } .velden { font-size: 16px; }
+  @media (max-width: 680px) {
+    dialog.detail { width: 100%; max-width: none; height: 100%; max-height: none; border-radius: 0; margin: 0; }
+    .detail-links { height: 52vh; } .detail-beeld .hoes { min-height: 0; } .detail-beeld img { max-height: none; } .detail-tekst { max-height: none; padding: 22px 18px calc(30px + env(safe-area-inset-bottom)); }
+    .sluit { position: fixed; top: calc(12px + env(safe-area-inset-top)); }
+  }
+  @media (max-width: 600px) { header.kop { grid-template-columns: 1fr; padding-left: 16px !important; padding-right: 16px !important; } #dag { aspect-ratio: 16/9; } }
+  @media (max-width: 420px) { .tab { padding: 7px 11px; font-size: 15px; } }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+  .beheer { display: flex; gap: 8px; width: 100%; } .beheer a { flex: 1; } .beheer a, .bewerk, .beheerknop { min-height: 46px; display: inline-flex; align-items: center; justify-content: center; padding: 0 16px; border-radius: 8px; font: 600 16px var(--sans); text-decoration: none; border: 1px solid #4a6150; color: #F5EEDC; background: transparent; cursor: pointer; }
+  .beheer .plus, .bewerk, .beheerknop.hoofd { background: var(--messing); color: #1B2A1E; border-color: var(--messing); } .bewerk { margin-top: 20px; }
+  .statusrij { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; } .statusrij .status { margin: 0; } .statusrij .beheerlink { font-size: 15px; color: var(--inkt-zacht); padding: 0 4px; }
+  .beheerlink { appearance: none; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; min-height: 44px; padding: 0; cursor: pointer; }
+  #beheer { border: 0; border-radius: 12px; padding: 22px; width: min(520px, calc(100vw - 32px)); background: var(--kaart); color: var(--inkt); } #beheer::backdrop { background: #101a12b0; }
+  #beheer h2 { font: 600 26px/1.15 var(--serif); margin: 0 0 10px; } #beheer p { margin: 0 0 12px; } #beheer textarea { width: 100%; min-height: 110px; font: 16px var(--sans); padding: 10px; border: 1px solid var(--lijn); border-radius: 8px; background: var(--papier); color: var(--inkt); }
+  #beheer .rijtje { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; } #beheer .beheerknop:not(.hoofd) { color: var(--inkt); border-color: var(--lijn); } #bmeld { font-weight: 600; min-height: 1.5em; margin-top: 12px !important; }
+  [hidden] { display: none !important; } @media (min-width: 760px) { .beheer { width: auto; } .beheer a { flex: none; } }
+  body.tv .beheer, body.tv .bewerk, body.tv .beheerlink { display: none; }
+  body.tv #dag, body.tv .blader { display: none; } body.tv header.kop { grid-template-columns: 1fr; }
+
   /* ---------- TV-weergave (?tv=1) ---------- */
   body.tv { font-size: 20px; }
   body.tv header.kop { padding-top: 36px; max-width: none; padding-left: 56px; padding-right: 56px; }
@@ -251,14 +288,16 @@
 </head>
 <body>
 
-<header class="kop">
-  <h1 id="sitetitel">De verzamelingen van Tom en Gerie</h1>
-  <p id="ondertitel">Platen, Stephen King en vondsten</p>
-</header>
+<div class="kopband"><header class="kop">
+  <div><h1 id="sitetitel">De verzamelingen van Tom en Gerie</h1>
+  <p id="ondertitel">Platen, Stephen King en vondsten</p></div>
+  <button id="dag" type="button" hidden></button>
+</header></div>
 
 <nav class="tabs" aria-label="Verzamelingen">
   <div class="tabs-binnen">
     <div class="tab-lijst" role="tablist" id="tabs"></div>
+    <div class="beheer" id="beheerbalk" hidden><a class="plus" id="plus" href="#">+ Toevoegen</a><a id="open" href="#">Beheren</a></div>
     <div class="bediening">
       <input class="zoek" id="zoek" type="search" placeholder="Zoeken…" aria-label="Zoeken">
       <select class="sorteer" id="sorteer" aria-label="Sorteren">
@@ -270,21 +309,30 @@
 </nav>
 
 <main>
-  <p class="status" id="status">Laden…</p>
+  <div class="statusrij"><p class="status" id="status">Laden…</p><button class="beheerlink" id="beheerlink" type="button">Beheer</button></div>
   <div id="inhoud"></div>
 </main>
 
-<footer id="voet"></footer>
+<footer><span id="voet"></span></footer>
+
+<dialog id="beheer" aria-labelledby="bkop">
+  <h2 id="bkop">Beheer</h2>
+  <p>Alleen voor de eigenaar. Plak hier het blokje uit "Kopieer instellingen als tekst". Daarna werken toevoegen en bewerken voor al je verzamelingen op dit apparaat.</p>
+  <textarea id="blok" aria-label="Instellingen" autocomplete="off" autocapitalize="off" spellcheck="false"></textarea>
+  <p id="bmeld" aria-live="polite"></p>
+  <div class="rijtje"><button class="beheerknop hoofd" id="bbewaar" type="button">Bewaar</button><button class="beheerknop" id="bdicht" type="button">Sluiten</button></div>
+</dialog>
 
 <dialog class="detail" id="detail">
   <button class="sluit" id="sluit" aria-label="Sluiten">×</button>
   <div class="detail-binnen">
-    <div class="detail-beeld" id="detail-beeld"></div>
+    <div class="detail-links"><div class="detail-beeld" id="detail-beeld"></div><button class="blader" id="vorige" type="button" aria-label="Vorige">‹</button><button class="blader" id="volgende" type="button" aria-label="Volgende">›</button></div>
     <div class="detail-tekst">
       <h2 id="detail-titel"></h2>
       <p class="detail-sub" id="detail-sub"></p>
       <dl class="velden" id="detail-velden"></dl>
       <div id="detail-tracks"></div>
+      <a class="bewerk" id="bewerk" href="#" hidden>Bewerken</a>
       <p class="tv-hint">Pijltjes: bladeren · Terug: sluiten</p>
     </div>
   </div>
@@ -295,6 +343,32 @@
   const $ = (id) => document.getElementById(id);
   const staat = { data: null, actief: null, zoek: "", sorteer: "naam" };
   const kleuren = ["#7a3b2e", "#2f4f4f", "#5b4a7a", "#8a6a2f", "#3d5a3a", "#6a2f4f", "#2f4a6a", "#7a5a3b"];
+
+  const BASIS = "./";
+
+  // Jaar van de eerste (Engelstalige) uitgave bij de Stephen King-boeken
+const KING = [
+  [1974, 'Carrie'], [1975, 'Bezeten stad', "Salem's Lot"], [1977, 'De Shining', 'The Shining'], [1978, 'Satanskinderen', 'Night Shift', 'Trucks'], [1978, 'De beproeving', 'The Stand'],
+  [1979, 'De marathon', 'The Long Walk'], [1979, 'Dodelijk dilemma', 'The Dead Zone'], [1980, 'Ogen van vuur', 'Firestarter'], [1980, 'The Mist', 'The Mist - Duistere krachten', 'Dichte mist'], [1981, 'Cujo'], [1981, 'Danse Macabre'],
+  [1982, 'De Scherpschutter', 'The Gunslinger'], [1982, '4 Seizoenen', 'Vier seizoenen', 'Different Seasons', 'De ontsnapping / De leerling'], [1983, 'Christine'], [1983, 'Dodenwake', 'Pet Sematary'], [1983, 'Silver Bullet', 'Silver Bullet (Het uur van de weerwolf)', 'Het uur van de weerwolf'],
+  [1984, 'De Talisman', 'The Talisman', 'Andere werelden dan deze (De Talisman & Zwart Huis)'], [1984, 'De Vervloeking', 'Thinner'], [1984, 'De ogen van de draak', 'Ogen van de draak', 'The Eyes of the Dragon'],
+  [1985, 'Duistere Krachten', 'Skeleton Crew', 'Het Rak en andere verhalen'], [1985, '4x Stephen King', '4 x Stephen King', 'The Bachman Books'], [1986, 'Het', 'It'], [1987, 'Misery'], [1987, 'Het Teken van Drie', 'The Drawing of the Three'], [1987, 'De Gloed', 'The Tommyknockers'],
+  [1989, 'De Duistere Kant', 'The Dark Half'], [1990, 'Tweeduister', 'Secret Window / Tweeduister', 'Four Past Midnight'], [1990, 'Schemerwereld'], [1991, 'Het Verloren Rijk', 'The Waste Lands'], [1991, 'De Noodzaak', 'Needful Things'],
+  [1992, 'De Spelbreker', "Gerald's Game"], [1992, 'Dolores Claiborne'], [1993, 'Nachtmerries en Droomlandschappen', 'Nightmares & Dreamscapes'], [1994, 'Insomnia'], [1995, 'Rosie', 'Rose Madder'],
+  [1996, 'The Green Mile', 'The Green Mile (De Groene Mijl)', 'De Green Mile', 'De Groene Mijl'], [1996, 'Desperation'], [1996, 'De regelaars', 'The Regulators'], [1997, 'Tovenaarsglas', 'Tovenaarsglas (De Donkere Toren 4)', 'Wizard and Glass'],
+  [1998, 'Vel over been', 'Bag of Bones'], [1999, 'Het meisje dat hield van Tom Gordon', 'The Girl Who Loved Tom Gordon'], [1999, 'Harten in Atlantis', 'Hearts in Atlantis'], [1999, 'De storm van de eeuw', 'Storm of the Century'],
+  [2000, 'Over leven en schrijven', 'On Writing'], [2000, 'Achtbaan', 'Riding the Bullet'], [2001, 'Dromenvanger', 'Dreamcatcher'], [2001, 'Zwart Huis', 'Black House'], [2002, 'Het geheim van de Buick', 'From a Buick 8'], [2002, 'Alles is Eventueel', "Everything's Eventual"],
+  [2003, 'Wolven van de Calla', 'Wolven van de Calla (De Donkere Toren 5)', 'Wolves of the Calla'], [2004, 'Een lied van Susannah', 'De Donkere Toren VI: Een lied van Susannah', 'Song of Susannah'], [2004, 'De Donkere Toren', 'The Dark Tower'],
+  [2005, 'De Colorado Kid', 'The Colorado Kid'], [2006, 'Mobiel', 'Cell'], [2006, "Lisey's Verhaal", "Lisey's Story"], [2007, 'Blaze'], [2008, 'Duma', 'Duma Key'], [2008, 'Na zonsondergang', 'Just After Sunset'],
+  [2009, 'Under the Dome', 'Under the Dome (Gevangen)', 'Gevangen'], [2009, 'King Goes to the Movies', 'King Goes to the Movies: Vijf verfilmde verhalen', 'Stephen King Goes to the Movies'], [2010, 'Aardedonker zonder sterren', 'Full Dark, No Stars'], [2010, 'Eenmalige zonde', 'Blockade Billy'],
+  [2011, '22-11-1963', '11/22/63', '11.22.1963'], [2012, 'De wind door het sleutelgat', 'De Donkere Toren: De wind door het sleutelgat', 'The Wind Through the Keyhole'], [2013, 'Joyland'], [2013, 'Dr. Sleep', 'Doctor Sleep'],
+  [2014, 'Mr. Mercedes'], [2014, 'Revival'], [2015, 'De eerlijke vinder', 'Finders Keepers'], [2015, 'De Bazaar van Boze Dromen', 'The Bazaar of Bad Dreams'], [2016, 'Wisseling van de wacht', 'End of Watch'], [2017, 'Schone Slaapsters', 'Sleeping Beauties'], [2017, 'De Gwendy Trilogie', 'Gwendy-trilogie', "Gwendy's Button Box"],
+  [2018, 'De Buitenstaander', 'The Outsider'], [2018, 'Verlichting', 'Elevation'], [2019, 'Het Instituut', 'The Institute'], [2020, 'If It Bleeds'], [2021, 'Later'], [2021, 'Billy Summers'], [2022, 'Fairy Tale'], [2023, 'Holly'], [2024, 'Duistere zaken', 'You Like It Darker'], [2025, 'Vrees niet', 'Never Flinch'], [2025, 'Hans en Grietje', 'Hansel and Gretel'],
+];
+const kaal = (s) => String(s || '').toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '');
+const KING_OP_TITEL = new Map();
+KING.forEach((k) => k.slice(1).forEach((t) => KING_OP_TITEL.set(kaal(t), k)));
+KING_OP_TITEL.set(kaal('Het pad naar De Donkere Toren: Alles over Stephen Kings Magnum Opus'), [2004, '']);
 
   function kleurVoor(tekst) {
     let h = 0;
@@ -322,7 +396,7 @@
     const hoes = el("div", { class: "hoes" });
     const beeld = el("div", { class: "beeld" });
     if (item.cover) {
-      const img = el("img", { src: item.cover, alt: item.naam, loading: groot ? "eager" : "lazy", decoding: "async" });
+      const img = el("img", { src: BASIS + item.cover, alt: item.naam, loading: groot ? "eager" : "lazy", decoding: "async" });
       img.addEventListener("error", () => { img.replaceWith(leegBeeld(item)); });
       beeld.append(img);
     } else {
@@ -340,7 +414,38 @@
     return d;
   }
 
+  // ---------- Beheer: de drie invoer-apps delen dit apparaat ----------
+  const APPS = {
+    "stephen-king": { pad: "../SK-Boeken/", sleutel: "boekenboek", wat: "Boek" },
+    "vinyl": { pad: "../Platencollectie/", sleutel: "platen", wat: "Plaat" },
+    "vondsten": { pad: "../Verzamelingen/", sleutel: "vondstenboek", wat: "Vondst" },
+  };
+  function isBeheerder(app) { try { return !!localStorage.getItem(app.sleutel + "_firebase_config"); } catch (e) { return false; } }
+  function tekenBeheer() {
+    const c = staat.data && staat.data.collecties.find((x) => x.id === staat.actief), app = c && APPS[c.slug];
+    $("beheerbalk").hidden = !app || !isBeheerder(app);
+    if (app) { $("plus").href = app.pad + "#nieuw"; $("plus").textContent = "+ " + app.wat + " toevoegen"; $("open").href = app.pad; }
+  }
+  $("beheerlink").addEventListener("click", () => { $("bmeld").textContent = Object.values(APPS).every(isBeheerder) ? "Dit apparaat is al ingesteld." : ""; $("beheer").showModal(); });
+  $("bdicht").addEventListener("click", () => $("beheer").close());
+  $("bbewaar").addEventListener("click", () => {
+    try {
+      const t = $("blok").value, b = JSON.parse(t.slice(t.indexOf("{"), t.lastIndexOf("}") + 1));
+      const cfg = typeof b.firebaseConfig === "string" ? JSON.parse(b.firebaseConfig) : b.firebaseConfig;
+      if (!cfg || !cfg.apiKey || !cfg.projectId) throw new Error();
+      for (const app of Object.values(APPS)) {
+        localStorage.setItem(app.sleutel + "_firebase_config", JSON.stringify(cfg));
+        if (b.geminiKey) localStorage.setItem(app.sleutel + "_gemini_key", b.geminiKey);
+      }
+      $("blok").value = "";
+      $("bmeld").textContent = "Gelukt. Bij de eerste keer toevoegen log je nog één keer in.";
+      tekenBeheer();
+    } catch (e) { $("bmeld").textContent = "Dit is niet het juiste blokje. Kopieer het opnieuw en plak de hele tekst."; }
+  });
+  addEventListener("pageshow", tekenBeheer);
+
   function tekenTabs() {
+    tekenBeheer();
     const lijst = $("tabs");
     lijst.replaceChildren();
     for (const c of staat.data.collecties) {
@@ -359,7 +464,7 @@
     if (c) history.replaceState(null, "", "#" + c.slug);
     tekenTabs();
     tekenRaster();
-    window.scrollTo({ top: 0 });
+    { const kop = document.querySelector(".kopband").offsetHeight; if (scrollY > kop || tv) window.scrollTo({ top: tv ? 0 : kop }); }
     if (tv) { const t = document.querySelector('.tab[aria-selected="true"]'); if (t) t.focus({ preventScroll: true }); }
   }
 
@@ -391,14 +496,25 @@
       knop.append(hoes, el("div", { class: "onderschrift" },
         el("div", { class: "titel", text: it.naam }),
         subregel(it) ? el("div", { class: "sub", text: subregel(it) }) : null));
-      knop.addEventListener("click", () => toon(it, c));
+      knop.addEventListener("click", () => toon(it, c, items));
       frag.append(knop);
     }
+    staat.lijst = items;
     raster.append(frag);
     inhoud.append(raster);
   }
 
-  function toon(item, c) {
+  function blader(d) {
+    const i = staat.lijst.indexOf(staat.open);
+    if (i < 0 || staat.lijst.length < 2) return;
+    toon(staat.lijst[(i + d + staat.lijst.length) % staat.lijst.length], staat.openIn);
+  }
+  function toon(item, c, lijst) {
+    if (lijst) staat.lijst = lijst;
+    staat.open = item; staat.openIn = c;
+    const app = APPS[c.slug];
+    $("bewerk").hidden = !app || !isBeheerder(app);
+    if (app) { const nr = (item.velden || []).find((v) => v[0] === "Inventarisnummer"); $("bewerk").href = app.pad + "#zoek=" + encodeURIComponent(nr ? nr[1] : item.naam); }
     const beeld = $("detail-beeld");
     beeld.replaceChildren(beeldVoor(item, true));
     $("detail-titel").textContent = item.naam;
@@ -445,6 +561,8 @@
           el("a", { href: item.discogs, target: "_blank", rel: "noopener", text: "Discogs" })));
       }
     }
+    document.querySelector(".detail-tekst").scrollTop = 0; $("detail").scrollTop = 0;
+    if ($("detail").open) return;
     staat.terugFocus = document.activeElement;
     $("detail").showModal();
     if (tv) {
@@ -518,12 +636,28 @@
       if (staat.terugFocus) staat.terugFocus.focus({ preventScroll: true });
     });
   }
+  $("vorige").addEventListener("click", () => blader(-1));
+  $("volgende").addEventListener("click", () => blader(1));
+  if (!tv) $("detail").addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") blader(-1); if (e.key === "ArrowRight") blader(1); });
+  let veegX = 0, veegY = 0;
+  document.querySelector(".detail-links").addEventListener("touchstart", (e) => { veegX = e.touches[0].clientX; veegY = e.touches[0].clientY; }, { passive: true });
+  document.querySelector(".detail-links").addEventListener("touchend", (e) => { const t = e.changedTouches[0], dx = t.clientX - veegX; if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(t.clientY - veegY)) blader(dx < 0 ? 1 : -1); });
+  function tekenDag() {
+    // Elke dag om de beurt een plaat, boek of vondst
+    const nu = new Date(), dag = Math.round(Date.UTC(nu.getFullYear(), nu.getMonth(), nu.getDate()) / 864e5), cs = staat.data.collecties;
+    const c = cs[dag % cs.length], lijst = c.items.filter((i) => i.cover);
+    if (!lijst.length) return;
+    const it = lijst[(dag * 37) % lijst.length];
+    $("dag").replaceChildren(el("img", { src: BASIS + it.cover, alt: "" }), el("span", {}, document.createTextNode((c.plaat ? "Plaat" : c.vorm === "boek" ? "Boek" : "Vondst") + " van vandaag"), el("b", { text: c.plaat && it.sub ? it.sub + " - " + it.naam : it.naam })));
+    $("dag").hidden = false;
+    $("dag").addEventListener("click", () => toon(it, c, lijst));
+  }
   $("sluit").addEventListener("click", () => $("detail").close());
   $("detail").addEventListener("click", (e) => { if (e.target === $("detail")) $("detail").close(); });
   $("zoek").addEventListener("input", (e) => { staat.zoek = e.target.value; tekenRaster(); });
   $("sorteer").addEventListener("change", (e) => { staat.sorteer = e.target.value; tekenRaster(); });
 
-  fetch("data.json", { cache: "no-cache" })
+  fetch(BASIS + "data.json", { cache: "no-cache" })
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then((data) => {
       staat.data = data;
@@ -531,11 +665,16 @@
       if (data.ondertitel) $("ondertitel").textContent = data.ondertitel;
       for (const c of data.collecties) {
         for (const it of c.items) {
+          if (c.vorm === "boek") {
+            const k = KING_OP_TITEL.get(kaal(it.naam));
+            if (k) { it.velden = [...(it.velden || [])]; it.velden.splice(2, 0, ["Eerste uitgave", String(k[0])]); const genre = (it.velden.find((v) => v[0] === "Genre") || [])[1]; it.sub = [/^\d{4}$/.test(it.sub) ? genre : it.sub, k[0]].filter(Boolean).join(" · "); }
+          }
           it.zoektekst = [it.naam, it.groep, ...(it.velden || []).map((v) => v[1]), ...(it.tracks || []).map((t) => t[1])].join(" ");
         }
       }
       const vanHash = data.collecties.find((c) => "#" + c.slug === location.hash);
       staat.actief = (vanHash || data.collecties[0] || {}).id;
+      tekenDag();
       tekenTabs();
       tekenRaster();
       if (tv) { const eerste = document.querySelector(".item"); if (eerste) eerste.focus({ preventScroll: true }); }
