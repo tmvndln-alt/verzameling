@@ -1,7 +1,7 @@
 {
  "titel": "De verzamelingen van Tom en Gerie",
  "ondertitel": "Platen, Stephen King en vondsten",
- "bijgewerkt": "2027-01-01T04:30:08+00:00",
+ "bijgewerkt": "2027-01-02T04:30:08+00:00",
  "collecties": [
   {
    "id": "01a18bce-3b9e-744d-bebf-d0201d07006b",
@@ -23680,6 +23680,40 @@
       [
        "Conditie",
        "gebruikte vintage staat met lichte veroudering"
+      ]
+     ]
+    },
+    {
+     "id": "01a2d442-4a43-7106-8bb6-36e3cee6b702",
+     "naam": "Vintage Emsa fondue- en snackcarrousel",
+     "sub": "jaren 70",
+     "groep": "",
+     "cover": "covers/01a2d442-4a43-7106-8bb6-36e3cee6b702-cface746.jpg",
+     "toegevoegd": "2027-01-01",
+     "velden": [
+      [
+       "Inventarisnummer",
+       "VB-0164"
+      ],
+      [
+       "Categorie",
+       "vintage kunststof serveerschaal"
+      ],
+      [
+       "Merk / maker",
+       "Emsa"
+      ],
+      [
+       "Periode",
+       "jaren 70"
+      ],
+      [
+       "Materiaal",
+       "kunststof"
+      ],
+      [
+       "Conditie",
+       "goede vintage staat"
       ]
      ]
     }
